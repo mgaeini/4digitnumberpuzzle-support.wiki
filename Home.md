@@ -1,4 +1,4 @@
-# 4 Digit Number Puzzle
+# 4 Digit Number Puzzle ([ios](https://apps.apple.com/us/app/4-digit-number-puzzle/id1574023539))
 
 A number puzzle game to play with your friends, other players or against computer!
 
